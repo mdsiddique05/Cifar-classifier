@@ -1,0 +1,21 @@
+gitignore
+# Generic
+*.log
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+
+# Flutter
+/build/
+/.dart_tool/
+/.idea/
+/.metadata
+/.packages
+*.iml
+*.flutter-plugins
+*.flutter-plugins-dependencies
